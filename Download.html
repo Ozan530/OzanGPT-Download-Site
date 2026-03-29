@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OzanGPT Public Download Site</title>
+    <style>
+        /* Sayfanın genel stili */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Başlık stili */
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            text-align: center;
+        }
+
+        /* Ana '<a>' etiketini butona dönüştüren stil */
+        .download-button {
+            /* Temel Görünüm */
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #27ae60; /* Yeşil ana renk */
+            color: white;
+            text-decoration: none; /* Alt çizgiyi kaldır */
+            font-size: 1.25rem;
+            font-weight: bold;
+            border-radius: 50px; /* Yuvarlak köşeler */
+            
+            /* Gölge ve Derinlik */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            
+            /* Animasyon geçişi */
+            transition: all 0.3s ease;
+            
+            /* İndirme ikonu için hazırlık (opsiyonel) */
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Fare üzerindeyken (Hover) efekti */
+        .download-button:hover {
+            background-color: #219150; /* Biraz daha koyu yeşil */
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+            transform: translateY(-2px); /* Hafifçe yukarı kalk */
+        }
+
+        /* Tıklandığı an (Active) efekti */
+        .download-button:active {
+            background-color: #1e8449; /* En koyu yeşil */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transform: translateY(1px); /* Hafifçe aşağı çök */
+        }
+
+        /* Opsiyonel: Metnin yanına bir indirme ikonu simülasyonu */
+        .download-button::before {
+            content: '⬇ '; /* Unicode indirme oku */
+            margin-right: 10px;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>↓ Click Here To Download OzanGPT ↓</h1>
+
+    <a href="OzanGPT - Python Uygulaması.py" class="download-button" download>
+        Buraya Tıkla Ve İndir!
+    </a>
+
+</body>
+</html>
